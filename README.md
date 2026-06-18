@@ -1,4 +1,4 @@
-# PRD: QuickSeq — Lightweight Sequence Diagram Generator
+QuickSeq — Lightweight Sequence Diagram Generator
 
 **Version:** 0.3 Draft  
 **Author:** Deepak  
